@@ -1,0 +1,58 @@
+ <!DOCTYPE html>                                                                                                                                                                                                              
+  <html lang="en">                                                                                                                                                                                                             
+  <head>                                                                                                                                                                                                                       
+      <meta charset="UTF-8">                                                                                                                                                                                                   
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">                                                                                                                                                   
+      <title>Sentinel Privacy Policy</title>                                                                                                                                                                                   
+      <style>                                                                                                                                                                                                                  
+          body { font-family: sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+          h1 { font-size: 1.6rem; }
+          h2 { font-size: 1.1rem; margin-top: 2rem; }
+          ul { padding-left: 1.4rem; }
+          li { margin-bottom: 0.4rem; }
+          p.updated { color: #666; font-size: 0.9rem; }
+      </style>
+  </head>
+  <body>
+
+  <h1>Sentinel Privacy Policy</h1>
+  <p class="updated">Last updated: April 28, 2026</p>
+
+  <p>Sentinel is a privacy and security audit app. All analysis is performed entirely on your device. No personal data is collected, stored remotely, or sold.</p>
+
+  <h2>Data that stays on your device only</h2>
+  <ul>
+      <li>Device security scan results</li>
+      <li>Installed app surveillance results</li>
+      <li>Phishing detection alerts</li>
+      <li>Your registered email address (stored in encrypted local storage, used solely to check data breach databases)</li>
+  </ul>
+
+  <h2>The only network request Sentinel makes</h2>
+  <p>To check if your email address has appeared in a known data breach, Sentinel sends the first 5 characters of a SHA-1 hash of your email to the Have I Been Pwned (HIBP) API. Your full email address is never transmitted.
+   This is a k-anonymity request — HIBP cannot identify your email from it.</p>
+
+  <h2>Permissions and why they are used</h2>
+  <ul>
+      <li><strong>READ_PHONE_STATE</strong> — detects SIM card anomalies and carrier changes as part of the device security audit</li>
+      <li><strong>ACCESS_FINE_LOCATION</strong> — required by Android to scan Wi-Fi network names for security analysis; no location data is stored or transmitted</li>
+      <li><strong>QUERY_ALL_PACKAGES</strong> — scans all installed apps to detect permission anomalies, sideloaded malware, and privilege escalation; no app data leaves the device</li>
+      <li><strong>BLUETOOTH_CONNECT</strong> — checks for suspicious Bluetooth-connected monitoring devices as part of the security audit</li>
+      <li><strong>USE_BIOMETRIC</strong> — optional app lock</li>
+      <li><strong>POST_NOTIFICATIONS</strong> — delivers phishing threat alerts</li>
+      <li><strong>INTERNET</strong> — used exclusively for the HIBP k-anonymity call described above</li>
+      <li><strong>VIBRATE</strong> — haptic feedback on interactions</li>
+  </ul>
+
+  <h2>Beta version</h2>
+  <p>The beta build logs anonymous diagnostic data (signal names, risk levels, a one-way hash of flagged messages) locally in an encrypted database. This data never leaves your device unless you explicitly export it via the
+   in-app export button and share it yourself.</p>
+
+  <h2>Third-party SDKs</h2>
+  <p>None that collect data. React Native runtime and SQLCipher are used locally only.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:akashyap.0508@gmail.com">akashyap.0508@gmail.com</a></p>
+
+  </body>
+  </html>
